@@ -14,14 +14,16 @@ describe("2027 verified competition catalog", () => {
     }
   });
 
-  it("lists 33 confirmed open registrations and two upcoming editions on verification day", () => {
+  it("lists verified statuses on verification day", () => {
     const items = VERIFIED_COMPETITION_CATALOG_2027.map(item => normalizeCompetitionStatus(item, new Date("2026-12-15T18:00:00Z")));
-    expect(items.filter(item => item.status === "OPEN")).toHaveLength(33);
-    expect(items.filter(item => item.status === "UPCOMING")).toHaveLength(2);
+    expect(items.filter(item => item.status === "OPEN")).toHaveLength(42);
+    expect(items.filter(item => item.status === "UPCOMING")).toHaveLength(19);
+    expect(items.filter(item => item.status === "CLOSED")).toHaveLength(4);
+    expect(items.filter(item => item.status === "UNKNOWN")).toHaveLength(2);
   });
 
   it("automatically closes expired registrations without inventing dates", () => {
-    const items = VERIFIED_COMPETITION_CATALOG_2027.map(item => normalizeCompetitionStatus(item, new Date("2027-10-02T18:00:00Z")));
+    const items = VERIFIED_COMPETITION_CATALOG_2027.map(item => normalizeCompetitionStatus(item, new Date("2029-01-01T18:00:00Z")));
     for (const item of items.filter(item => item.registrationEnd !== null)) {
       expect(item.status).toBe("CLOSED");
     }
@@ -30,5 +32,7 @@ describe("2027 verified competition catalog", () => {
     const wro = items.find(item => item.id === "wro-brasil-2027");
     expect(wro?.status).toBe("UPCOMING");
     expect(wro?.registrationEnd).toBeNull();
+    expect(items.find(item => item.id === "isef-2027")?.status).toBe("CLOSED");
+    expect(items.find(item => item.id === "south-summit-brazil-2027")?.status).toBe("UNKNOWN");
   });
 });

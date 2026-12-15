@@ -1742,6 +1742,1505 @@ const entries: Omit<LiveCompetition, "slug">[] = [
     "level": "Internacional",
     "sourceName": "IMAV Steering Committee / EESC-USP — fonte oficial",
     "regulationUrl": "https://www.imavs.org/2027/"
+  },
+  {
+    "id": "entrepreneurship-world-cup-2027",
+    "name": "Entrepreneurship World Cup 2027",
+    "organizer": "Global Entrepreneurship Network",
+    "type": "Competição de Startups",
+    "areas": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Startups",
+      "Empreendedores"
+    ],
+    "city": "Riad",
+    "state": "",
+    "country": "Arábia Saudita",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Híbrida",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": "2027-05-31",
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "OPEN",
+    "description": "Copa mundial de empreendedorismo com participantes de mais de 166 países.",
+    "eligibility": "Empreendedores e startups de diferentes estágios; consultar regras da edição.",
+    "modalities": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://entrepreneurshipworldcup.com/ewc-registration-window-extended/",
+    "sourceName": "Global Entrepreneurship Network — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Prazo prorrogado até 31/05/2027; final global anunciada para novembro de 2027.",
+    "task": "Copa mundial de empreendedorismo com participantes de mais de 166 países.",
+    "registrationUrl": "https://entrepreneurshipworldcup.com/ewc-registration-window-extended/"
+  },
+  {
+    "id": "blue-ocean-2027",
+    "name": "Blue Ocean Student Entrepreneur Competition 2027",
+    "organizer": "Blue Ocean Student Entrepreneurs",
+    "type": "Competição de Startups",
+    "areas": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "Online",
+    "state": "",
+    "country": "Internacional",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Online",
+    "participation": "Ambos",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": "2027-02-21",
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "OPEN",
+    "description": "Competição global de pitches empreendedores para estudantes do ensino médio.",
+    "eligibility": "Estudantes do ensino médio; apresentar pitch seguindo as regras.",
+    "modalities": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://blueoceancompetition.org/",
+    "sourceName": "Blue Ocean Student Entrepreneurs — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Entrega até 21/02/2027 na página oficial.",
+    "task": "Competição global de pitches empreendedores para estudantes do ensino médio.",
+    "registrationUrl": "https://blueoceancompetition.org/"
+  },
+  {
+    "id": "wmf-startup-competition-2027",
+    "name": "WMF International Startup Competition 2027",
+    "organizer": "We Make Future / Search On Media Group",
+    "type": "Competição de Startups",
+    "areas": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Startups",
+      "Empreendedores"
+    ],
+    "city": "Bolonha",
+    "state": "",
+    "country": "Itália",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Híbrida",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": "2026-09-16",
+    "registrationEnd": "2027-03-12",
+    "eventDate": "2027-06-12",
+    "free": null,
+    "confidence": 100,
+    "status": "OPEN",
+    "description": "Competição internacional de startups com seleção e apresentação para investidores.",
+    "eligibility": "Startups e pequenas empresas inovadoras, nacionais e internacionais.",
+    "modalities": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://en.wemakefuture.it/call/startup-competition/",
+    "sourceName": "We Make Future / Search On Media Group — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Regulamento confirma abertura em 16/09/2026; primeira fase até 12/03/2027, segunda até 09/04/2027 e final em 12/06/2027.",
+    "task": "Competição internacional de startups com seleção e apresentação para investidores.",
+    "registrationUrl": "https://en.wemakefuture.it/call/startup-competition/",
+    "regulationUrl": "https://en.wemakefuture.it/startup-competition/instructions/"
+  },
+  {
+    "id": "web-summit-rio-pitch-2027",
+    "name": "Web Summit Rio — PITCH 2027",
+    "organizer": "Web Summit",
+    "type": "Competição de Startups",
+    "areas": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Startups",
+      "Empreendedores"
+    ],
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "country": "Brasil",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-06-14",
+    "free": null,
+    "confidence": 100,
+    "status": "OPEN",
+    "description": "Competição internacional de pitches durante o Web Summit Rio.",
+    "eligibility": "Startups expositoras ALPHA/BETA, com captação inferior a €5 milhões e demais critérios do programa.",
+    "modalities": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://rio.websummit.com/pt-br/startups/pitch/",
+    "sourceName": "Web Summit — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Aplicação para o programa de startups de 2027 disponível; PITCH reservado a startups expositoras elegíveis, sem prazo próprio publicado. Evento 14–17/06/2027.",
+    "task": "Competição internacional de pitches durante o Web Summit Rio.",
+    "registrationUrl": "https://rio.websummit.com/pt-br/startups/pitch/"
+  },
+  {
+    "id": "south-summit-madrid-2027",
+    "name": "South Summit Madrid — Startup Competition 2027",
+    "organizer": "South Summit",
+    "type": "Competição de Startups",
+    "areas": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Startups",
+      "Empreendedores"
+    ],
+    "city": "Madrid",
+    "state": "",
+    "country": "Espanha",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": "2027-01-31",
+    "eventDate": "2027-06-02",
+    "free": true,
+    "confidence": 100,
+    "status": "OPEN",
+    "description": "Seleção de 100 startups para apresentar seus negócios a investidores e empresas.",
+    "eligibility": "Startups legalmente constituídas de qualquer país, em qualquer estágio.",
+    "modalities": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://www.southsummit.io/en/content/startup-competition",
+    "sourceName": "South Summit — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Inscrição gratuita até 31/01/2027; evento de 02 a 04/06/2027.",
+    "task": "Seleção de 100 startups para apresentar seus negócios a investidores e empresas.",
+    "registrationUrl": "https://www.southsummit.io/en/content/startup-competition"
+  },
+  {
+    "id": "south-summit-brazil-2027",
+    "name": "South Summit Brazil — Startup Competition 2027",
+    "organizer": "South Summit",
+    "type": "Competição de Startups",
+    "areas": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Startups",
+      "Empreendedores"
+    ],
+    "city": "Porto Alegre",
+    "state": "RS",
+    "country": "Brasil",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-04-14",
+    "free": true,
+    "confidence": 80,
+    "status": "UNKNOWN",
+    "description": "Competição global de startups com 50 finalistas em Porto Alegre.",
+    "eligibility": "Startups de diferentes setores, países e estágios, conforme regulamento.",
+    "modalities": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://www.southsummit.io/e/brazil-2027/en/content/startup-competition-2027",
+    "sourceName": "South Summit — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Página pública informa prazo de 14/12/2026, mas o portal de submissão exibe 20/12/2026; confirme diretamente. Evento 14–16/04/2027.",
+    "task": "Competição global de startups com 50 finalistas em Porto Alegre.",
+    "registrationUrl": "https://www.southsummit.io/e/brazil-2027/en/content/startup-competition-2027"
+  },
+  {
+    "id": "mit-solve-global-2027",
+    "name": "MIT Solve — Global Challenges 2027",
+    "organizer": "MIT Solve",
+    "type": "Desafio de Inovação",
+    "areas": [
+      "Tecnologia",
+      "Impacto Social",
+      "Inovação"
+    ],
+    "targetAudience": [
+      "Startups",
+      "Empreendedores",
+      "Ensino Superior",
+      "Profissionais",
+      "Público geral"
+    ],
+    "city": "Online",
+    "state": "",
+    "country": "Internacional",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Híbrida",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": "2026-09-22",
+    "registrationEnd": "2026-11-06",
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "CLOSED",
+    "description": "Seleção global de soluções tecnológicas para desafios sociais.",
+    "eligibility": "Equipes e organizações com soluções alinhadas aos desafios oficiais.",
+    "modalities": [
+      "Tecnologia",
+      "Impacto Social",
+      "Inovação"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://solve.mit.edu/events/2027-global-application-clinic-1-1-3-2-3-1-1-2",
+    "sourceName": "MIT Solve — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Janela de submissão anunciada de 22/09 a 06/11/2026.",
+    "task": "Seleção global de soluções tecnológicas para desafios sociais.",
+    "registrationUrl": "https://solve.mit.edu/events/2027-global-application-clinic-1-1-3-2-3-1-1-2"
+  },
+  {
+    "id": "diamond-challenge-2027",
+    "name": "Diamond Challenge 2027",
+    "organizer": "University of Delaware — Horn Entrepreneurship",
+    "type": "Competição de Startups",
+    "areas": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "Newark",
+    "state": "",
+    "country": "Estados Unidos",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Híbrida",
+    "participation": "Equipe",
+    "minAge": 14,
+    "maxAge": 18,
+    "registrationStart": "2026-09-16",
+    "registrationEnd": "2027-01-14",
+    "eventDate": "2027-04-29",
+    "free": null,
+    "confidence": 100,
+    "status": "OPEN",
+    "description": "Competição internacional de empreendedorismo jovem com premiação total anunciada de US$100 mil.",
+    "eligibility": "Jovens de 14 a 18 anos, equipes de 2 a 4 estudantes com orientador adulto.",
+    "modalities": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://diamondchallenge.org/competition/",
+    "sourceName": "University of Delaware — Horn Entrepreneurship — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Submissões de 16/09/2026 até 14/01/2027; final em 29–30/04/2027.",
+    "task": "Competição internacional de empreendedorismo jovem com premiação total anunciada de US$100 mil.",
+    "registrationUrl": "https://diamondchallenge.org/competition/",
+    "regulationUrl": "https://horn.udel.edu/participant-toolkit-2627"
+  },
+  {
+    "id": "conrad-challenge-2027",
+    "name": "Conrad Challenge 2026–2027",
+    "organizer": "Space Center Houston / Conrad Challenge",
+    "type": "Desafio de Inovação",
+    "areas": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia",
+      "Ciência"
+    ],
+    "targetAudience": [
+      "Ensino Fundamental",
+      "Ensino Médio"
+    ],
+    "city": "Houston",
+    "state": "",
+    "country": "Estados Unidos",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Híbrida",
+    "participation": "Equipe",
+    "minAge": 13,
+    "maxAge": 18,
+    "registrationStart": "2026-08-27",
+    "registrationEnd": "2026-10-30",
+    "eventDate": "2027-04-21",
+    "free": null,
+    "confidence": 100,
+    "status": "CLOSED",
+    "description": "Desafio global de ciência, inovação e empreendedorismo para jovens.",
+    "eligibility": "Jovens de 13 a 18 anos; etapa de inovação restrita aos participantes já inscritos.",
+    "modalities": [
+      "Empreendedorismo",
+      "Inovação",
+      "Tecnologia",
+      "Ciência"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://conrad.spacecenter.org/the-challenge/",
+    "sourceName": "Space Center Houston / Conrad Challenge — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Inscrição inicial encerrou em 30/10/2026; etapa de inovação até 08/01/2027; summit 21–24/04/2027.",
+    "task": "Desafio global de ciência, inovação e empreendedorismo para jovens.",
+    "registrationUrl": "https://conrad.spacecenter.org/the-challenge/"
+  },
+  {
+    "id": "climatelaunchpad-2027",
+    "name": "ClimateLaunchpad 2027",
+    "organizer": "ClimateLaunchpad",
+    "type": "Competição de Startups",
+    "areas": [
+      "Sustentabilidade",
+      "Tecnologia",
+      "Empreendedorismo"
+    ],
+    "targetAudience": [
+      "Startups",
+      "Empreendedores"
+    ],
+    "city": "A definir",
+    "state": "",
+    "country": "Internacional",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Híbrida",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Competição global de ideias de negócios com impacto climático.",
+    "eligibility": "Empreendedores com ideias verdes; verificar critérios e países participantes.",
+    "modalities": [
+      "Sustentabilidade",
+      "Tecnologia",
+      "Empreendedorismo"
+    ],
+    "stages": [
+      "Classificação ou inscrição conforme regulamento",
+      "Competição"
+    ],
+    "officialUrl": "https://climatelaunchpad.org/application-form/",
+    "sourceName": "ClimateLaunchpad — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Organizador anuncia a próxima edição de 2027; calendário de inscrições ainda não divulgado.",
+    "task": "Competição global de ideias de negócios com impacto climático.",
+    "registrationUrl": "https://climatelaunchpad.org/application-form/"
+  },
+  {
+    "id": "nasa-space-apps-next",
+    "name": "NASA International Space Apps Challenge — próxima edição",
+    "organizer": "NASA",
+    "type": "Hackathon",
+    "areas": [
+      "Espaço",
+      "Ciência",
+      "Programação",
+      "Dados"
+    ],
+    "targetAudience": [
+      "Ensino Superior",
+      "Profissionais",
+      "Público geral",
+      "Ensino Fundamental",
+      "Ensino Médio"
+    ],
+    "city": "Várias cidades / Online",
+    "state": "",
+    "country": "Internacional",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Híbrida",
+    "participation": "Ambos",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": null,
+    "free": null,
+    "confidence": 80,
+    "status": "UNKNOWN",
+    "description": "Hackathon global com dados abertos e desafios científicos da NASA.",
+    "eligibility": "Público de diversas idades e experiências, conforme regras locais.",
+    "modalities": [
+      "Espaço",
+      "Ciência",
+      "Programação",
+      "Dados"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://www.spaceappschallenge.org/resources/participant-faqs/",
+    "sourceName": "NASA — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Última edição em 14–15/11/2026; calendário da próxima edição não confirmado.",
+    "task": "Hackathon global com dados abertos e desafios científicos da NASA.",
+    "registrationUrl": "https://www.spaceappschallenge.org/resources/participant-faqs/"
+  },
+  {
+    "id": "robocup-world-2027",
+    "name": "RoboCup 2027 — Campeonato Mundial",
+    "organizer": "RoboCup Federation",
+    "type": "Campeonato",
+    "areas": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "targetAudience": [
+      "Ensino Superior",
+      "Profissionais"
+    ],
+    "city": "Nuremberg",
+    "state": "",
+    "country": "Alemanha",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-06-15",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Campeonato internacional de robótica autônoma, IA e pesquisa aplicada.",
+    "eligibility": "Equipes de universidades, laboratórios e outros grupos; qualificação conforme liga.",
+    "modalities": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "stages": [
+      "Classificação ou inscrição conforme regulamento",
+      "Competição"
+    ],
+    "officialUrl": "https://2027.robocup.org/",
+    "sourceName": "RoboCup Federation — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Evento anunciado de 15 a 21/06/2027; regras de cada liga e inscrição específica.",
+    "task": "Campeonato internacional de robótica autônoma, IA e pesquisa aplicada.",
+    "registrationUrl": "https://2027.robocup.org/"
+  },
+  {
+    "id": "robocup-junior-world-2027",
+    "name": "RoboCupJunior 2027 — Mundial",
+    "organizer": "RoboCupJunior",
+    "type": "Campeonato",
+    "areas": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "targetAudience": [
+      "Ensino Fundamental",
+      "Ensino Médio"
+    ],
+    "city": "Nuremberg",
+    "state": "",
+    "country": "Alemanha",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-06-17",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Campeonato mundial juvenil de robótica com desafios de resgate, futebol e apresentações.",
+    "eligibility": "Equipes escolares qualificadas conforme seleção nacional e regras da modalidade.",
+    "modalities": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "stages": [
+      "Seleção nacional",
+      "Mundial"
+    ],
+    "officialUrl": "https://junior.robocup.org/",
+    "sourceName": "RoboCupJunior — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Mundial anunciado de 17 a 21/06/2027; não é inscrição direta para o mundial.",
+    "task": "Campeonato mundial juvenil de robótica com desafios de resgate, futebol e apresentações.",
+    "registrationUrl": "https://junior.robocup.org/"
+  },
+  {
+    "id": "vex-worlds-2027",
+    "name": "VEX Robotics World Championship 2027",
+    "organizer": "Robotics Education & Competition Foundation",
+    "type": "Campeonato",
+    "areas": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "targetAudience": [
+      "Ensino Fundamental",
+      "Ensino Médio",
+      "Ensino Superior"
+    ],
+    "city": "Las Vegas",
+    "state": "",
+    "country": "Estados Unidos",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-04-23",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Campeonato mundial de robótica educacional VEX.",
+    "eligibility": "Equipes qualificadas por eventos reconhecidos da temporada; categorias por nível escolar.",
+    "modalities": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "stages": [
+      "Etapas regionais",
+      "Classificação",
+      "Mundial"
+    ],
+    "officialUrl": "https://www.vexworlds.com/",
+    "sourceName": "Robotics Education & Competition Foundation — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Mundial anunciado de 23 a 30/04/2027; classificação via eventos oficiais.",
+    "task": "Campeonato mundial de robótica educacional VEX.",
+    "registrationUrl": "https://events.vex.com/"
+  },
+  {
+    "id": "first-robotics-brasil-2027",
+    "name": "FIRST Robotics Competition — Regional Salvador 2027",
+    "organizer": "FIRST",
+    "type": "Campeonato",
+    "areas": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "Salvador",
+    "state": "BA",
+    "country": "Brasil",
+    "level": "Nacional",
+    "scope": "Nacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-03-18",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Etapa regional brasileira de robótica industrial educacional da FIRST.",
+    "eligibility": "Equipes escolares FRC cadastradas e habilitadas para a etapa.",
+    "modalities": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "stages": [
+      "Classificação ou inscrição conforme regulamento",
+      "Competição"
+    ],
+    "officialUrl": "https://frc-events.firstinspires.org/2027/BRBA",
+    "sourceName": "FIRST — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Regional listada no calendário oficial para 18–21/03/2027; inscrição não confirmada.",
+    "task": "Etapa regional brasileira de robótica industrial educacional da FIRST.",
+    "registrationUrl": "https://frc-events.firstinspires.org/2027/BRBA"
+  },
+  {
+    "id": "first-world-championship-2027",
+    "name": "FIRST Championship 2027 — Mundial de Robótica",
+    "organizer": "FIRST",
+    "type": "Campeonato",
+    "areas": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "targetAudience": [
+      "Ensino Fundamental",
+      "Ensino Médio"
+    ],
+    "city": "Houston",
+    "state": "",
+    "country": "Estados Unidos",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-04-28",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Final internacional das principais modalidades FIRST de robótica educacional.",
+    "eligibility": "Equipes que avançam por critérios de classificação de cada programa; participação por convite.",
+    "modalities": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "stages": [
+      "Etapas classificatórias",
+      "Convite",
+      "Mundial"
+    ],
+    "officialUrl": "https://www.firstinspires.org/programs/first-championship",
+    "sourceName": "FIRST — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Evento oficial 28/04 a 01/05/2027; acesso competitivo por classificação.",
+    "task": "Final internacional das principais modalidades FIRST de robótica educacional.",
+    "registrationUrl": "https://www.firstinspires.org/programs/first-championship"
+  },
+  {
+    "id": "isef-2027",
+    "name": "Regeneron International Science and Engineering Fair (ISEF) 2027",
+    "organizer": "Society for Science",
+    "type": "Feira Científica",
+    "areas": [
+      "Ciência",
+      "Pesquisa",
+      "Inovação",
+      "Engenharia"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "Los Angeles",
+    "state": "",
+    "country": "Estados Unidos",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Ambos",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-05-08",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Feira científica internacional de referência para projetos de pesquisa de estudantes.",
+    "eligibility": "Estudantes do ensino médio selecionados em feiras afiliadas; não há inscrição direta no mundial.",
+    "modalities": [
+      "Ciência",
+      "Pesquisa",
+      "Inovação",
+      "Engenharia"
+    ],
+    "stages": [
+      "Feira afiliada",
+      "Classificação",
+      "ISEF"
+    ],
+    "officialUrl": "https://www.societyforscience.org/isef/",
+    "sourceName": "Society for Science — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Final oficial 08–14/05/2027; encaminhamento via feira afiliada.",
+    "task": "Feira científica internacional de referência para projetos de pesquisa de estudantes.",
+    "registrationUrl": "https://www.societyforscience.org/isef/",
+    "regulationUrl": "https://www.societyforscience.org/isef/international-rules/"
+  },
+  {
+    "id": "genius-olympiad-2027",
+    "name": "GENIUS Olympiad 2027",
+    "organizer": "GENIUS Olympiad",
+    "type": "Feira Científica",
+    "areas": [
+      "Sustentabilidade",
+      "Ciência",
+      "Tecnologia",
+      "Inovação"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "Rochester",
+    "state": "",
+    "country": "Estados Unidos",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Ambos",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-06-07",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Competição global de projetos estudantis relacionados a sustentabilidade e meio ambiente.",
+    "eligibility": "Estudantes do ensino médio; respeitar critérios de cada categoria.",
+    "modalities": [
+      "Sustentabilidade",
+      "Ciência",
+      "Tecnologia",
+      "Inovação"
+    ],
+    "stages": [
+      "Classificação ou inscrição conforme regulamento",
+      "Competição"
+    ],
+    "officialUrl": "https://geniusolympiad.org/",
+    "sourceName": "GENIUS Olympiad — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Edição 2027 anunciada; não reutilizado o prazo de 2026.",
+    "task": "Competição global de projetos estudantis relacionados a sustentabilidade e meio ambiente.",
+    "registrationUrl": "https://geniusolympiad.org/"
+  },
+  {
+    "id": "imo-world-2027",
+    "name": "International Mathematical Olympiad (IMO) 2027",
+    "organizer": "IMO / Comitê Organizador 2027",
+    "type": "Olimpíada",
+    "areas": [
+      "Matemática",
+      "Raciocínio Lógico"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "Budapeste",
+    "state": "",
+    "country": "Hungria",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Individual",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-07-16",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Olimpíada mundial de matemática para equipes nacionais estudantis.",
+    "eligibility": "Seleção pelo país; no Brasil, acompanhar o processo oficial da OBM.",
+    "modalities": [
+      "Matemática",
+      "Raciocínio Lógico"
+    ],
+    "stages": [
+      "Seleção nacional",
+      "Mundial"
+    ],
+    "officialUrl": "https://imo2027.hu/",
+    "sourceName": "IMO / Comitê Organizador 2027 — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Evento anunciado de 16 a 26/07/2027; sem inscrição direta internacional.",
+    "task": "Olimpíada mundial de matemática para equipes nacionais estudantis.",
+    "registrationUrl": "https://imo2027.hu/",
+    "regulationUrl": "https://www.imo-official.org/regulations/"
+  },
+  {
+    "id": "ioi-world-2027",
+    "name": "International Olympiad in Informatics (IOI) 2027",
+    "organizer": "IOI / Comitê Organizador 2027",
+    "type": "Olimpíada",
+    "areas": [
+      "Programação",
+      "Computação",
+      "Algoritmos"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "Potsdam",
+    "state": "",
+    "country": "Alemanha",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Individual",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Principal competição internacional de programação algorítmica para estudantes pré-universitários.",
+    "eligibility": "Delegações nacionais selecionadas; acompanhar a OBI no Brasil.",
+    "modalities": [
+      "Programação",
+      "Computação",
+      "Algoritmos"
+    ],
+    "stages": [
+      "Seleção nacional",
+      "Mundial"
+    ],
+    "officialUrl": "https://ioi2027.de/",
+    "sourceName": "IOI / Comitê Organizador 2027 — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Edição 2027 confirmada em Potsdam; participação por seleção nacional.",
+    "task": "Principal competição internacional de programação algorítmica para estudantes pré-universitários.",
+    "registrationUrl": "https://ioi2027.de/"
+  },
+  {
+    "id": "icho-world-2027",
+    "name": "International Chemistry Olympiad (IChO) 2027",
+    "organizer": "IChO / Comitê Organizador 2027",
+    "type": "Olimpíada",
+    "areas": [
+      "Química",
+      "Ciência"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "Taipei",
+    "state": "",
+    "country": "Taiwan",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Individual",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-07-19",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Olimpíada internacional de química com provas práticas e teóricas.",
+    "eligibility": "Delegações nacionais de estudantes, selecionadas pelos respectivos países.",
+    "modalities": [
+      "Química",
+      "Ciência"
+    ],
+    "stages": [
+      "Seleção nacional",
+      "Mundial"
+    ],
+    "officialUrl": "https://2027icho.k12ea.gov.tw/",
+    "sourceName": "IChO / Comitê Organizador 2027 — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Evento anunciado para 19–28/07/2027; seleção nacional obrigatória.",
+    "task": "Olimpíada internacional de química com provas práticas e teóricas.",
+    "registrationUrl": "https://2027icho.k12ea.gov.tw/"
+  },
+  {
+    "id": "ibo-world-2027",
+    "name": "International Biology Olympiad (IBO) 2027",
+    "organizer": "International Biology Olympiad",
+    "type": "Olimpíada",
+    "areas": [
+      "Biologia",
+      "Ciência"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "Varsóvia",
+    "state": "",
+    "country": "Polônia",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Individual",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-07-18",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Olimpíada mundial de biologia com avaliações teóricas e práticas.",
+    "eligibility": "Estudantes selecionados em delegações nacionais; no Brasil, acompanhar a OBB.",
+    "modalities": [
+      "Biologia",
+      "Ciência"
+    ],
+    "stages": [
+      "Seleção nacional",
+      "Mundial"
+    ],
+    "officialUrl": "https://www.ibo-info.org/en/contest/future-ibos.html",
+    "sourceName": "International Biology Olympiad — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Calendário oficial indica 18–25/07/2027; sem inscrição direta internacional.",
+    "task": "Olimpíada mundial de biologia com avaliações teóricas e práticas.",
+    "registrationUrl": "https://www.ibo-info.org/en/contest/future-ibos.html"
+  },
+  {
+    "id": "ipho-world-2027",
+    "name": "International Physics Olympiad (IPhO) 2027",
+    "organizer": "IPhO / Comitê Organizador",
+    "type": "Olimpíada",
+    "areas": [
+      "Física",
+      "Ciência",
+      "Matemática"
+    ],
+    "targetAudience": [
+      "Ensino Médio"
+    ],
+    "city": "A definir",
+    "state": "",
+    "country": "Arábia Saudita",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Individual",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Olimpíada internacional de física para estudantes pré-universitários.",
+    "eligibility": "Delegações selecionadas pelos países; no Brasil, acompanhar a OBF.",
+    "modalities": [
+      "Física",
+      "Ciência",
+      "Matemática"
+    ],
+    "stages": [
+      "Seleção nacional",
+      "Mundial"
+    ],
+    "officialUrl": "https://www.spa.gov.sa/N2632590",
+    "sourceName": "IPhO / Comitê Organizador — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Anúncio oficial do país anfitrião para 2027; datas ainda não confirmadas.",
+    "task": "Olimpíada internacional de física para estudantes pré-universitários.",
+    "registrationUrl": "https://www.spa.gov.sa/N2632590"
+  },
+  {
+    "id": "icpc-world-finals-2027",
+    "name": "ICPC World Finals 2027 — Maratona de Programação",
+    "organizer": "ICPC Foundation",
+    "type": "Campeonato",
+    "areas": [
+      "Programação",
+      "Algoritmos",
+      "Computação"
+    ],
+    "targetAudience": [
+      "Ensino Superior"
+    ],
+    "city": "A definir",
+    "state": "",
+    "country": "Internacional",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Final mundial do campeonato universitário de programação competitiva.",
+    "eligibility": "Equipes universitárias qualificadas por provas regionais; no Brasil, acompanhar a Maratona SBC.",
+    "modalities": [
+      "Programação",
+      "Algoritmos",
+      "Computação"
+    ],
+    "stages": [
+      "Maratona regional",
+      "Classificação",
+      "Mundial"
+    ],
+    "officialUrl": "https://icpc.global/regionals/finder/World-Finals-2027",
+    "sourceName": "ICPC Foundation — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Edição de 2027 listada pelo ICPC; participação mediante classificação e calendário regional.",
+    "task": "Final mundial do campeonato universitário de programação competitiva.",
+    "registrationUrl": "https://maratona.sbc.org.br/"
+  },
+  {
+    "id": "formula-sae-brasil-2027",
+    "name": "23ª Formula SAE Brasil 2027",
+    "organizer": "SAE BRASIL",
+    "type": "Campeonato",
+    "areas": [
+      "Engenharia",
+      "Automobilismo",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Ensino Superior"
+    ],
+    "city": "Tatuí",
+    "state": "SP",
+    "country": "Brasil",
+    "level": "Nacional",
+    "scope": "Nacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": "2026-12-15",
+    "eventDate": "2027-07-28",
+    "free": false,
+    "confidence": 100,
+    "status": "OPEN",
+    "description": "Competição universitária de projeto, construção e avaliação de carros de fórmula.",
+    "eligibility": "Equipes universitárias com cadastro e pagamento conforme regulamento.",
+    "modalities": [
+      "Engenharia",
+      "Automobilismo",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://saebrasil.org.br/formula-sae-brasil-informacoes/",
+    "sourceName": "SAE BRASIL — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Documento oficial informa encerramento da segunda fase em 15/12/2026 às 23h59 de Brasília; evento 28/07 a 01/08/2027.",
+    "task": "Competição universitária de projeto, construção e avaliação de carros de fórmula.",
+    "registrationUrl": "https://saebrasil.org.br/formula-sae-brasil-informacoes/",
+    "regulationUrl": "https://arquivos.saebrasil.org.br/2027/Formula/A01Registration23rdFSAEBCompetition.pdf"
+  },
+  {
+    "id": "baja-sae-brasil-2027",
+    "name": "Baja SAE Brasil — Nacional 2027",
+    "organizer": "SAE BRASIL",
+    "type": "Campeonato",
+    "areas": [
+      "Engenharia",
+      "Automobilismo",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Ensino Superior"
+    ],
+    "city": "A definir",
+    "state": "",
+    "country": "Brasil",
+    "level": "Nacional",
+    "scope": "Nacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": "2026-09-15",
+    "eventDate": "2027-03-31",
+    "free": false,
+    "confidence": 100,
+    "status": "CLOSED",
+    "description": "Competição nacional de engenharia para desenvolver veículos off-road universitários.",
+    "eligibility": "Equipes de instituições de ensino superior conforme regulamento SAE.",
+    "modalities": [
+      "Engenharia",
+      "Automobilismo",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://saebrasil.org.br/baja-nacional-inscricoes/",
+    "sourceName": "SAE BRASIL — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Inscrições encerradas em 15/09/2026; evento nacional anunciado de 31/03 a 04/04/2027.",
+    "task": "Competição nacional de engenharia para desenvolver veículos off-road universitários.",
+    "registrationUrl": "https://saebrasil.org.br/baja-nacional-inscricoes/"
+  },
+  {
+    "id": "aerodesign-sae-brasil-2027",
+    "name": "AeroDesign SAE Brasil 2027",
+    "organizer": "SAE BRASIL",
+    "type": "Campeonato",
+    "areas": [
+      "Engenharia",
+      "Aeronáutica",
+      "Tecnologia"
+    ],
+    "targetAudience": [
+      "Ensino Superior"
+    ],
+    "city": "A definir",
+    "state": "",
+    "country": "Brasil",
+    "level": "Nacional",
+    "scope": "Nacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": "2027-10-28",
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Competição universitária de projeto e construção de aeronaves rádio-controladas.",
+    "eligibility": "Equipes universitárias; cumprir regulamento de engenharia e segurança.",
+    "modalities": [
+      "Engenharia",
+      "Aeronáutica",
+      "Tecnologia"
+    ],
+    "stages": [
+      "Classificação ou inscrição conforme regulamento",
+      "Competição"
+    ],
+    "officialUrl": "https://saebrasil.org.br/eventos/aero-design-sae-brasil/",
+    "sourceName": "SAE BRASIL — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Calendário oficial indica 28–31/10/2027, sem prazo de inscrição confirmado.",
+    "task": "Competição universitária de projeto e construção de aeronaves rádio-controladas.",
+    "registrationUrl": "https://saebrasil.org.br/eventos/aero-design-sae-brasil/"
+  },
+  {
+    "id": "wro-world-2027",
+    "name": "World Robot Olympiad — Final Internacional 2027",
+    "organizer": "WRO Association",
+    "type": "Campeonato",
+    "areas": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "targetAudience": [
+      "Ensino Fundamental",
+      "Ensino Médio",
+      "Ensino Superior"
+    ],
+    "city": "A definir",
+    "state": "",
+    "country": "Índia",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Final mundial de robótica educacional com categorias de missão, esportes, inovação e engenharia.",
+    "eligibility": "Equipes qualificadas pelos organizadores nacionais; acompanhar WRO Brasil.",
+    "modalities": [
+      "Robótica",
+      "Engenharia",
+      "Programação"
+    ],
+    "stages": [
+      "Classificação nacional",
+      "Mundial"
+    ],
+    "officialUrl": "https://wro-association.org/world-robot-olympiad-international-final-2026-concludes-in-puerto-rico-india-announced-as-2027-host/",
+    "sourceName": "WRO Association — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Índia anunciada como sede de 2027 em comunicado de 10/12/2026; datas pendentes.",
+    "task": "Final mundial de robótica educacional com categorias de missão, esportes, inovação e engenharia.",
+    "registrationUrl": "https://wro-association.org/world-robot-olympiad-international-final-2026-concludes-in-puerto-rico-india-announced-as-2027-host/"
+  },
+  {
+    "id": "xprize-accelerate-learning-2027",
+    "name": "XPRIZE Accelerate Learning — Core Track",
+    "organizer": "XPRIZE Foundation",
+    "type": "Desafio de Inovação",
+    "areas": [
+      "Educação",
+      "Tecnologia",
+      "Pesquisa"
+    ],
+    "targetAudience": [
+      "Startups",
+      "Empreendedores",
+      "Ensino Superior",
+      "Profissionais",
+      "Público geral"
+    ],
+    "city": "Online",
+    "state": "",
+    "country": "Internacional",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Híbrida",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": "2027-03-15",
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "OPEN",
+    "description": "Competição global de inovação para acelerar alfabetização e numeramento de crianças.",
+    "eligibility": "Equipes e organizações multidisciplinares capazes de propor, testar e implementar soluções.",
+    "modalities": [
+      "Educação",
+      "Tecnologia",
+      "Pesquisa"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://www.xprize.org/competitions/accelerate-learning",
+    "sourceName": "XPRIZE Foundation — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Core Track: inscrição e qualificação até 15/03/2027; Moonshot Track tem prazo diferente, em 15/02/2027. Datas preliminares.",
+    "task": "Competição global de inovação para acelerar alfabetização e numeramento de crianças.",
+    "registrationUrl": "https://www.xprize.org/competitions/accelerate-learning"
+  },
+  {
+    "id": "xprize-accelerate-learning-moonshot-2027",
+    "name": "XPRIZE Accelerate Learning — Moonshot Track",
+    "organizer": "XPRIZE Foundation",
+    "type": "Desafio de Inovação",
+    "areas": [
+      "Educação",
+      "Tecnologia",
+      "Pesquisa"
+    ],
+    "targetAudience": [
+      "Startups",
+      "Empreendedores",
+      "Ensino Superior",
+      "Profissionais",
+      "Público geral"
+    ],
+    "city": "Online",
+    "state": "",
+    "country": "Internacional",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Híbrida",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": "2027-02-15",
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "OPEN",
+    "description": "Trilha de pesquisa e inovação transformadora da competição XPRIZE para aprendizagem inicial.",
+    "eligibility": "Equipes e organizações que atendam aos critérios da trilha Moonshot.",
+    "modalities": [
+      "Educação",
+      "Tecnologia",
+      "Pesquisa"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://www.xprize.org/competitions/accelerate-learning",
+    "sourceName": "XPRIZE Foundation — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Inscrição e submissão de qualificação até 15/02/2027; data preliminar sujeita a mudança.",
+    "task": "Trilha de pesquisa e inovação transformadora da competição XPRIZE para aprendizagem inicial.",
+    "registrationUrl": "https://www.xprize.org/competitions/accelerate-learning"
+  },
+  {
+    "id": "nasa-herc-2027",
+    "name": "NASA Human Exploration Rover Challenge 2027",
+    "organizer": "NASA",
+    "type": "Campeonato",
+    "areas": [
+      "Engenharia",
+      "Robótica",
+      "Espaço"
+    ],
+    "targetAudience": [
+      "Ensino Fundamental",
+      "Ensino Médio",
+      "Ensino Superior"
+    ],
+    "city": "Huntsville",
+    "state": "",
+    "country": "Estados Unidos",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Equipe",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": "2026-09-17",
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "CLOSED",
+    "description": "Desafio internacional educacional de construção e operação de rovers de exploração.",
+    "eligibility": "Equipes escolares e universitárias, sujeitas às regras da NASA.",
+    "modalities": [
+      "Engenharia",
+      "Robótica",
+      "Espaço"
+    ],
+    "stages": [
+      "Inscrição",
+      "Avaliação",
+      "Competição"
+    ],
+    "officialUrl": "https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/",
+    "sourceName": "NASA — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Propostas da edição 2027 até 17/09/2026; calendário de entregas publicado.",
+    "task": "Desafio internacional educacional de construção e operação de rovers de exploração.",
+    "registrationUrl": "https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/"
+  },
+  {
+    "id": "worldskills-americas-2027",
+    "name": "WorldSkills Americas 2027",
+    "organizer": "WorldSkills Americas",
+    "type": "Campeonato",
+    "areas": [
+      "Tecnologia",
+      "Engenharia",
+      "Formação Profissional"
+    ],
+    "targetAudience": [
+      "Ensino Técnico",
+      "Ensino Superior"
+    ],
+    "city": "A definir",
+    "state": "",
+    "country": "Costa Rica",
+    "level": "Internacional",
+    "scope": "Internacional",
+    "format": "Presencial",
+    "participation": "Ambos",
+    "minAge": null,
+    "maxAge": null,
+    "registrationStart": null,
+    "registrationEnd": null,
+    "eventDate": null,
+    "free": null,
+    "confidence": 100,
+    "status": "UPCOMING",
+    "description": "Competição continental de habilidades técnicas e profissionais, incluindo modalidades tecnológicas.",
+    "eligibility": "Competidores selecionados pelas organizações nacionais participantes, como o SENAI no Brasil.",
+    "modalities": [
+      "Tecnologia",
+      "Engenharia",
+      "Formação Profissional"
+    ],
+    "stages": [
+      "Classificação ou inscrição conforme regulamento",
+      "Competição"
+    ],
+    "officialUrl": "https://worldskills.org/media/news/worldskills-americas-general-assembly-2026-sets-plan-transform-tvet-region/",
+    "sourceName": "WorldSkills Americas — fonte oficial",
+    "evidence": "Verificado em 15/12/2026. Organização confirma sede na Costa Rica em 2027; datas e seleções pendentes.",
+    "task": "Competição continental de habilidades técnicas e profissionais, incluindo modalidades tecnológicas.",
+    "registrationUrl": "https://worldskills.org/media/news/worldskills-americas-general-assembly-2026-sets-plan-transform-tvet-region/"
   }
 ];
 

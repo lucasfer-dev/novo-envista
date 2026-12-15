@@ -7,6 +7,6 @@ export function normalizeCompetitionStatus(event: LiveCompetition, now = new Dat
   const isDate = (value: string | null): value is string => Boolean(value && /^\d{4}-\d{2}-\d{2}$/.test(value));
   if (isDate(event.registrationEnd) && event.registrationEnd < today) return { ...event, status: "CLOSED" };
   if (isDate(event.registrationStart) && event.registrationStart > today && event.status === "OPEN") return { ...event, status: "UPCOMING" };
-  if (!isDate(event.registrationEnd) && isDate(event.eventDate) && event.eventDate < today && event.status === "OPEN") return { ...event, status: "CLOSED" };
+  if (!isDate(event.registrationEnd) && isDate(event.eventDate) && event.eventDate < today && (event.status === "OPEN" || event.status === "UPCOMING")) return { ...event, status: "CLOSED" };
   return event;
 }
