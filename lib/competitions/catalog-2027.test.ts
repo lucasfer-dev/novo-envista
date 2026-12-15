@@ -14,15 +14,19 @@ describe("2027 verified competition catalog", () => {
     }
   });
 
-  it("lists 11 confirmed open registrations and one upcoming edition on verification day", () => {
+  it("lists 33 confirmed open registrations and two upcoming editions on verification day", () => {
     const items = VERIFIED_COMPETITION_CATALOG_2027.map(item => normalizeCompetitionStatus(item, new Date("2026-12-15T18:00:00Z")));
-    expect(items.filter(item => item.status === "OPEN")).toHaveLength(11);
-    expect(items.filter(item => item.status === "UPCOMING")).toHaveLength(1);
+    expect(items.filter(item => item.status === "OPEN")).toHaveLength(33);
+    expect(items.filter(item => item.status === "UPCOMING")).toHaveLength(2);
   });
 
   it("automatically closes expired registrations without inventing dates", () => {
-    const items = VERIFIED_COMPETITION_CATALOG_2027.map(item => normalizeCompetitionStatus(item, new Date("2027-04-20T18:00:00Z")));
-    expect(items.filter(item => item.status === "CLOSED")).toHaveLength(11);
+    const items = VERIFIED_COMPETITION_CATALOG_2027.map(item => normalizeCompetitionStatus(item, new Date("2027-10-02T18:00:00Z")));
+    for (const item of items.filter(item => item.registrationEnd !== null)) {
+      expect(item.status).toBe("CLOSED");
+    }
+    expect(items.find(item => item.id === "sunnyhacks-2027-01")?.status).toBe("CLOSED");
+    expect(items.find(item => item.id === "loreal-brandstorm-2027")?.registrationEnd).toBeNull();
     const wro = items.find(item => item.id === "wro-brasil-2027");
     expect(wro?.status).toBe("UPCOMING");
     expect(wro?.registrationEnd).toBeNull();
