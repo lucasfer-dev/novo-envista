@@ -4,7 +4,7 @@ Plataforma web para participantes, equipes, projetos, aprendizado e conexão com
 
 > Este repositório é apresentado como um case de engenharia full stack. A documentação separa explicitamente o caminho de produção, superfícies históricas e protótipos para que nenhuma funcionalidade seja considerada existente apenas por estar descrita no README.
 
-[Aplicação publicada](https://novo-envista.vercel.app/) · [Arquitetura](docs/ARCHITECTURE.md) · [Política de segurança](SECURITY.md)
+[Aplicação publicada](https://useenvista.com.br/) · [Arquitetura](docs/ARCHITECTURE.md) · [Política de segurança](SECURITY.md)
 
 ## O problema
 
