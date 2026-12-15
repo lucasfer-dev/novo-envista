@@ -4,6 +4,7 @@ import { scanExtraOfficialCompetitions } from "@/lib/competitions/extra-live-sou
 import { scanCatalogOfficialCompetitions } from "@/lib/competitions/catalog-live-scan";
 import type { CompetitionStatus, LiveCompetition, LiveCompetitionsResponse } from "@/lib/competitions/types";
 import { VERIFIED_COMPETITION_CATALOG_2026 } from "@/lib/competitions/catalog-2026";
+import { VERIFIED_COMPETITION_CATALOG_2027 } from "@/lib/competitions/catalog-2027";
 import { logServerEvent, requestIdFromHeaders, safeErrorName } from "@/lib/observability/logger";
 import { createClient } from "@/lib/supabase/server";
 import { normalizeCompetitionStatus } from "@/lib/competitions/status-validation";
@@ -72,7 +73,7 @@ export async function GET(request: NextRequest) {
       scanCatalogOfficialCompetitions({ fresh }),
     ]);
     const result: LiveCompetitionsResponse = {
-      items: mergeItems([...primary.items, ...extra.items, ...curated.items, ...VERIFIED_COMPETITION_CATALOG_2026]),
+      items: mergeItems([...primary.items, ...extra.items, ...curated.items, ...VERIFIED_COMPETITION_CATALOG_2026, ...VERIFIED_COMPETITION_CATALOG_2027]),
       checkedAt: new Date().toISOString(),
       sourcesChecked: primary.sourcesChecked + extra.sourcesChecked + curated.sourcesChecked,
       errors: [...primary.errors, ...extra.errors, ...curated.errors],
@@ -113,7 +114,7 @@ export async function GET(request: NextRequest) {
       return NextResponse.json(
         {
           ...fallback,
-          items: mergeItems(fallback.items),
+          items: mergeItems([...fallback.items, ...VERIFIED_COMPETITION_CATALOG_2027]),
           errors: [
             ...result.errors,
             ...(fallback.errors || []),
@@ -155,7 +156,7 @@ export async function GET(request: NextRequest) {
       return NextResponse.json(
         {
           ...fallback,
-          items: mergeItems(fallback.items),
+          items: mergeItems([...fallback.items, ...VERIFIED_COMPETITION_CATALOG_2027]),
           errors: ["Scanner nativo indisponível; usando fallback do RoboComp.", ...(fallback.errors || [])],
           mode: "envista-scan-fallback-robocomp",
         } satisfies LiveCompetitionsResponse,
